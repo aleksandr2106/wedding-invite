@@ -61,7 +61,7 @@ h2 {
 }
 
 .topnav-brand {
-  font-family: 'Marck Script', cursive;
+  font-family: 'Dancing Script', cursive;
   font-size: 1.5rem;
   color: #fff;
   text-decoration: none;
@@ -148,7 +148,7 @@ h2 {
 }
 
 .hero-names {
-  font-family: 'Marck Script', cursive;
+  font-family: 'Dancing Script', cursive;
   font-size: clamp(3.5rem, 11vw, 7rem);
   line-height: 1;
   margin-bottom: 1rem;
@@ -364,7 +364,9 @@ h2 {
 }
 
 .calendar-month {
-  font-family: 'Marck Script', cursive;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 600;
   font-size: 1.9rem;
   text-align: center;
   color: var(--accent-dark);
@@ -630,7 +632,7 @@ h2 {
 }
 
 .footer-names {
-  font-family: 'Marck Script', cursive;
+  font-family: 'Dancing Script', cursive;
   font-size: 2rem;
   margin-bottom: 0.5rem;
 }
