@@ -1,3 +1,12 @@
+// Персональне звернення до гостей через параметр ?greeting= в URL
+// Приклад: index.html?greeting=Дорогі%20Влад%20та%20Інна
+const greetingText = new URLSearchParams(window.location.search).get('greeting');
+if (greetingText) {
+  const greetingEl = document.getElementById('heroGreeting');
+  greetingEl.textContent = greetingText;
+  greetingEl.hidden = false;
+}
+
 // Дата весілля — заміни на свою (формат: рік, місяць-1, день, година, хвилина)
 const WEDDING_DATE = new Date(2026, 7, 28, 13, 0, 0);
 

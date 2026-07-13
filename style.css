@@ -147,6 +147,19 @@ h2 {
   opacity: 0.9;
 }
 
+.hero-greeting {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  margin-bottom: 1rem;
+  color: var(--butter);
+}
+
+.hero-greeting[hidden] {
+  display: none;
+}
+
 .hero-names {
   font-family: 'Dancing Script', cursive;
   font-size: clamp(3.5rem, 11vw, 7rem);
