@@ -150,10 +150,10 @@ h2 {
 .hero-greeting {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
-  font-weight: 600;
-  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  font-weight: 700;
+  font-size: clamp(1.3rem, 3.6vw, 1.9rem);
   margin-bottom: 1rem;
-  color: var(--butter);
+  color: #fff;
 }
 
 .hero-greeting[hidden] {
