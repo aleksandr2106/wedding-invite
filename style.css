@@ -374,11 +374,11 @@ h2 {
 }
 
 .calendar-year {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.9rem;
-  letter-spacing: 0.05em;
-  color: var(--text);
-  opacity: 0.7;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: var(--accent-dark);
   vertical-align: middle;
 }
 
@@ -568,7 +568,7 @@ h2 {
   height: 64px;
   border-radius: 50%;
   border: 1.5px solid var(--sage);
-  background: linear-gradient(160deg, var(--champagne), var(--butter));
+  background: var(--card-bg);
   display: flex;
   align-items: center;
   justify-content: center;
