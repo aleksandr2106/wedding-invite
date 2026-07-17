@@ -148,10 +148,10 @@ h2 {
 }
 
 .hero-greeting {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
+  font-family: 'Montserrat', sans-serif;
   font-weight: 700;
-  font-size: clamp(1.3rem, 3.6vw, 1.9rem);
+  font-size: clamp(1.05rem, 2.6vw, 1.4rem);
+  letter-spacing: 0.02em;
   margin-bottom: 1rem;
   color: #fff;
 }
